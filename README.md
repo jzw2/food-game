@@ -1,7 +1,20 @@
 # Food Game
 
-A small static game site, automatically deployed to GitHub Pages.
+A small TypeScript game site, automatically deployed to GitHub Pages.
 
-## Local preview
+## Development
 
-Open `index.html` in a browser.
+Enter the Nix development shell and install dependencies:
+
+```sh
+nix develop
+npm ci
+```
+
+Start the local development server:
+
+```sh
+npm run dev
+```
+
+Build for production with `npm run build`.
